@@ -1,4 +1,4 @@
-# Rayane
+# bigrceo
 
 Solo developer. I ship small on-chain and data tools fast, and I keep them running.
 
@@ -23,4 +23,4 @@ TypeScript, Next.js, Cloudflare Workers, Solidity, Anchor, Telegram Bot API.
 
 ## Work with me
 
-Fixed price, fixed deadline. Contact details are on the [demo page](https://botshop.qubit-web.workers.dev).
+Fixed price, fixed deadline. Open an issue on any repo here to reach me.
