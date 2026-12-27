@@ -17,4 +17,4 @@ TypeScript, Next.js, Cloudflare Workers, Solidity, Anchor, Telegram Bot API.
 
 ## Work with me
 
-Fixed price, fixed deadline. Open an issue on any repo here to reach me.
+Fixed price, fixed deadline. Message me on X: [@rayanemadeit](https://x.com/rayanemadeit).
